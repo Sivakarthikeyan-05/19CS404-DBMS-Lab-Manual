@@ -1,6 +1,6 @@
 # Experiment 6: Joins
-## NAME : MANORAJAPRIYAN.L.E 
-## REG NO : 212225040227
+## NAME : Sivakarthikeyan V
+## REG NO : 212225220098
 ## AIM
 To study and implement different types of joins.
 
