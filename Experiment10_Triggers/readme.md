@@ -1,6 +1,6 @@
 # Experiment 10: PL/SQL – Triggers
 # Name : Sivakarthikeyan V
-# Reg.no : 2122252200987
+# Reg.no : 212225220098
 ## AIM
 To write and execute PL/SQL trigger programs for automating actions in response to specific table events like INSERT, UPDATE, or DELETE.
 
