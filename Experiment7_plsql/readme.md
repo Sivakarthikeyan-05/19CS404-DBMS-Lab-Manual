@@ -1,5 +1,6 @@
 # Experiment 7: PL/SQL – Variables, Control Structures and Loops
-
+# Name : Sivakarthikeyan V
+# Reg.no : 212225220098
 ## AIM
 To write and execute simple PL/SQL programs using variables, loops, and conditional statements.
 
